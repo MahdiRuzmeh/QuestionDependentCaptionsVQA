@@ -12,7 +12,8 @@ Checks the 277,318 `ok` captions by hand, separately from the model verdicts. Th
 labelled on 1 December 2026, after the other items). `labels_reviewer2_items1-100.json`:
 items 1–100, labelled with a separate page that contained no other labels. The four disagreements on whether a caption is
 correct (items 22, 37, 38, 56) were resolved in discussion: `labels_adjudicated.json` = reviewer 1 with these items replaced.
-The rates use this file; they are the same as with reviewer 1 alone. Agreement and κ use the labels before discussion.
+The reported rates are computed from the adjudicated labels. Agreement statistics are computed from the
+independent labels before discussion.
 
 ```
 python analyse_review.py --labels labels_reviewer1.json labels_reviewer2_items1-100.json --adjudicated labels_adjudicated.json
