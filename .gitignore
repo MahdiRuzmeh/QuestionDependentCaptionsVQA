@@ -1,0 +1,7 @@
+dataset/
+.venv/
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]

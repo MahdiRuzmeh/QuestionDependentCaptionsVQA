@@ -1,0 +1,51 @@
+# Development runs: the same model, trained without the validation and development sets (paper, Table 9).
+
+seed: 0
+train_questions_json: ../dataset/v2_OpenEnded_mscoco_train2014_questions.json
+train_annotations_json: ../dataset/v2_mscoco_train2014_annotations.json
+val_questions_json: ../dataset/v2_OpenEnded_mscoco_val2014_questions.json
+val_annotations_json: ../dataset/v2_mscoco_val2014_annotations.json
+train_images_dir: ../dataset/train2014
+val_images_dir: ../dataset/val2014
+
+# --- train = all train2014 + val2014 questions on images outside dev/test (643,110 questions) ---
+exclude_captioner_images: false
+train_include_val: true
+qd_captions_json: ../dataset/vqa_v2_qd_captions_full_train2014.json
+num_train_questions: null
+val_rng_replay_row_range: [0, 264318]   # fixes the development and validation sets
+num_dev_questions: 5000
+num_test_questions: 10000
+
+work_dir: outputs/mcan_dev
+crossfit_folds_json: data/crossfit_folds.json
+caption_requests_json: outputs/mcan_dev/caption_requests.json
+captions_json: outputs/mcan_dev/captions/captions_crossfit.json
+answer_min_count: 9            # 3,148 answers on train + val (3,091 on the development split)
+word_min_count: 1              # GloVe covers rare words
+max_question_len: 14
+max_caption_len: 24
+
+max_regions: 37
+region_dim: 2048
+
+# --- model: MCAN-style encoder–decoder co-attention (Yu et al. 2019, "small") ---
+glove_path: null               # set by the Kaggle runner (glove.*.300d.txt); null → random embeddings
+word_dim: 300
+hidden_dim: 512
+num_heads: 8
+ff_dim: 2048
+num_layers: 6
+dropout: 0.1
+
+# --- training: MCAN schedule (Adam 0.9/0.98, warm-up, ×0.2 at epochs 10 and 12) ---
+epochs: 13
+batch_size: 64
+learning_rate: 0.0001
+warmup_epochs: 2
+lr_decay_epochs: [10, 12]
+lr_decay_factor: 0.2
+grad_clip: 5.0
+
+# --- caption dropout (caption models only) ---
+caption_dropout: 0.3

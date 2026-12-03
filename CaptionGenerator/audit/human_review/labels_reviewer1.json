@@ -1,0 +1,3505 @@
+{
+ "n_items": 500,
+ "labels": {
+  "1": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "2": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "3": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "4": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "5": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "6": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "7": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 0,
+   "visual": 1
+  },
+  "8": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "9": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "10": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "11": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "12": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "13": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "14": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "15": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "16": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "17": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "18": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "19": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "20": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "21": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "22": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "23": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "24": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "25": {
+   "visual": 0,
+   "grammar": 1,
+   "facts": 1,
+   "subject": 1,
+   "answer": 1
+  },
+  "26": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "27": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "28": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "29": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "30": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "31": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "32": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "33": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "34": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "35": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "36": {
+   "grammar": 0,
+   "facts": 1,
+   "subject": 1,
+   "answer": 1,
+   "visual": 1
+  },
+  "37": {
+   "answer": 1,
+   "facts": 0,
+   "subject": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "38": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "39": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "40": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "41": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "visual": 1,
+   "grammar": 1
+  },
+  "42": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "43": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "44": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "45": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "46": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "47": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "48": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "49": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "50": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "51": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "52": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "53": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 0,
+   "visual": 1
+  },
+  "54": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "55": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "56": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "57": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "58": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "59": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "60": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "61": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "62": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "visual": 1,
+   "grammar": 1
+  },
+  "63": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "64": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "65": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "66": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "67": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "68": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "69": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "70": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "71": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "72": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "73": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "74": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "75": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "76": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "77": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "78": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "79": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "80": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "81": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "82": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "83": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "84": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "85": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "86": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "87": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "88": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "visual": 1,
+   "grammar": 1
+  },
+  "89": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "90": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "91": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "92": {
+   "answer": 1,
+   "facts": 1,
+   "subject": 1,
+   "visual": 1,
+   "grammar": 1
+  },
+  "93": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "94": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "95": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "96": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "97": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "98": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "99": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "100": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "visual": 1,
+   "grammar": 1
+  },
+  "101": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "102": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "103": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "104": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "105": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "106": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "107": {
+   "answer": 1,
+   "subject": 1,
+   "grammar": 1,
+   "facts": 1,
+   "visual": 1
+  },
+  "108": {
+   "subject": 1,
+   "answer": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "109": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "110": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "111": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "112": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "113": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "114": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "115": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "116": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "117": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "118": {
+   "answer": 1,
+   "subject": 1,
+   "grammar": 1,
+   "facts": 1,
+   "visual": 1
+  },
+  "119": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "120": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "121": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "122": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "123": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "124": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "125": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "126": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "127": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "128": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "129": {
+   "facts": 0,
+   "grammar": 1,
+   "subject": 0,
+   "answer": 1,
+   "visual": 1
+  },
+  "130": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "131": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "132": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "133": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "134": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "135": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "136": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "137": {
+   "answer": 1,
+   "facts": 1,
+   "subject": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "138": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "139": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "140": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "141": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "142": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "143": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "144": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "145": {
+   "grammar": 0,
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "visual": 1
+  },
+  "146": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "147": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "148": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "149": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "150": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "151": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "152": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "153": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "154": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "155": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "156": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "157": {
+   "facts": 0,
+   "answer": 1,
+   "subject": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "158": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "159": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "160": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "161": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "162": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "163": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "164": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "165": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "166": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "167": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "168": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "169": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "170": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "171": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "172": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "173": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "174": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "175": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "176": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "177": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "178": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "179": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "180": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "181": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "182": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "183": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "184": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "185": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "186": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "187": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "188": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "189": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "190": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "191": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "192": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "193": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "194": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "195": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "196": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "197": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "198": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "199": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "200": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "201": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "202": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 0,
+   "visual": 1
+  },
+  "203": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "204": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "205": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "206": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "207": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "208": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "209": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "210": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "211": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "212": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "213": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "214": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "215": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "216": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "217": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "218": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "219": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "220": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "221": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "222": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "223": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "224": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "225": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "226": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "227": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "228": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "229": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "230": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "231": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "232": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "233": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "234": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "235": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "236": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "237": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "238": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "239": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "240": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "241": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "242": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "243": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "244": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "245": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "246": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "247": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "248": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "249": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "250": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "251": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "252": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "253": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "254": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "255": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "256": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "257": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "258": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "259": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "260": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "261": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "262": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "263": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "264": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "265": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "266": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "267": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "268": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "269": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "270": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "271": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "272": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "273": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "274": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "275": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "276": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "277": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "278": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "279": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 0,
+   "visual": 1
+  },
+  "280": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "281": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "282": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "283": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "284": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "285": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "286": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "287": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "288": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "289": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "290": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "291": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "292": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 0,
+   "visual": 1
+  },
+  "293": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "294": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "295": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "296": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "297": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "298": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "299": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "300": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "301": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "302": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "303": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "304": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "305": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "306": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "307": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "308": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "309": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "310": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "311": {
+   "facts": 0,
+   "answer": 1,
+   "subject": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "312": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "313": {
+   "answer": 1,
+   "subject": 0,
+   "facts": 1,
+   "grammar": 0,
+   "visual": 1
+  },
+  "314": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "315": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "316": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "317": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "318": {
+   "visual": 0,
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1
+  },
+  "319": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "320": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 0,
+   "visual": 1
+  },
+  "321": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "322": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "323": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "324": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "325": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "326": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "327": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "328": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "329": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "330": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "331": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "332": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "333": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "334": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "335": {
+   "answer": 1,
+   "subject": 0,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "336": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "337": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "338": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "339": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "340": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "341": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "342": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "343": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "344": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "345": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "346": {
+   "answer": 0,
+   "subject": 0,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "347": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "348": {
+   "facts": 0,
+   "answer": 1,
+   "subject": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "349": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "350": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "351": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "352": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "353": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "354": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "355": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "356": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "357": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "358": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "359": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "360": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "361": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "362": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "363": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "364": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "365": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "366": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "367": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "368": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "369": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "370": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "371": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "372": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "373": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "374": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "375": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "376": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "377": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "378": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "379": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "380": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "381": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "382": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "383": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "384": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "385": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "386": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "387": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "388": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "389": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "390": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "391": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "392": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "393": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "394": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "395": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "396": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "397": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "398": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "399": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "400": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "401": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "402": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "403": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "404": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "405": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "406": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "407": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "408": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "409": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "410": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "411": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "412": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "413": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "414": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "415": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "416": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "417": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "418": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "419": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "420": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "421": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "422": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "423": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "424": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "425": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "426": {
+   "answer": 0,
+   "subject": 0,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "427": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "428": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "429": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "430": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "431": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "432": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "433": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "434": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "435": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "436": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "437": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "438": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "439": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "440": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "441": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "442": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "443": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "444": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "445": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "446": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "447": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "448": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "449": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "450": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "451": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "452": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "453": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "454": {
+   "answer": 1,
+   "subject": 0,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "455": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "456": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "457": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "458": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "459": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "460": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "461": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "462": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "463": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "464": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "465": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "466": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "467": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "468": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "469": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "470": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "471": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "472": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "473": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "474": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "475": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "476": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 0
+  },
+  "477": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "478": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "479": {
+   "visual": 0,
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1
+  },
+  "480": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "481": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "482": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "483": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "484": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "485": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "486": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "487": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "488": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "489": {
+   "answer": 1,
+   "subject": 0,
+   "facts": 0,
+   "grammar": 1,
+   "visual": 1
+  },
+  "490": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "491": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "492": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "493": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "494": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "495": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "496": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "497": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "498": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "499": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  },
+  "500": {
+   "answer": 1,
+   "subject": 1,
+   "facts": 1,
+   "grammar": 1,
+   "visual": 1
+  }
+ }
+}

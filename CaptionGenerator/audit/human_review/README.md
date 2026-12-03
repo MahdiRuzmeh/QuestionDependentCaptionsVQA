@@ -1,0 +1,32 @@
+# Human review of the caption dataset
+
+Checks the 277,318 `ok` captions by hand, separately from the model verdicts. The review does not change the dataset.
+
+**Sample.** 300 captions without and 200 with the "suspicious" mark, drawn at random (seed 20261128) and shuffled
+(`make_review_sample.py`, `sample_key.json`). `review.html` shows neither the group nor any model verdict.
+
+**Criteria (Yes / No).** (1) the reference answer is stated correctly; (2) the subject and relation of the question are kept;
+(3) no fact is added; (4) grammatical; (5) the question can be answered from the image. Correct = (1), (2) and (3).
+
+**Labels (anonymous).** `labels_reviewer1.json`: 500 items (item 330 had been skipped and was
+labelled on 1 December 2026, after the other items). `labels_reviewer2_items1-100.json`:
+items 1–100, labelled with a separate page that contained no other labels. The four disagreements on whether a caption is
+correct (items 22, 37, 38, 56) were resolved in discussion: `labels_adjudicated.json` = reviewer 1 with these items replaced.
+The rates use this file; they are the same as with reviewer 1 alone. Agreement and κ use the labels before discussion.
+
+```
+python analyse_review.py --labels labels_reviewer1.json labels_reviewer2_items1-100.json --adjudicated labels_adjudicated.json
+```
+
+**Results** (`review_results.md`): estimated error rate of the training captions 1.8% (95% interval 1.3% to 3.3%).
+
+| Criterion, items 1–100 | No, reviewer 1 / 2 | Agreement | Cohen's κ |
+|---|--:|--:|--:|
+| 1 answer | 0 / 1 | 99% | 0.00 |
+| 2 subject and relation | 0 / 1 | 99% | 0.00 |
+| 3 no added fact | 4 / 2 | 96% | 0.32 |
+| 4 grammatical | 3 / 0 | 97% | 0.00 |
+| 5 visually answerable | 14 / 12 | 88% | 0.47 |
+| correct (1–3) | 4 / 4 | 96% | 0.48 |
+
+κ is unstable here because "No" is rare; where one reviewer gave no "No" at all it is 0 whatever the agreement.
