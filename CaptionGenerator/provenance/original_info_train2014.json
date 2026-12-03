@@ -1,0 +1,170 @@
+{
+ "description": "VQA v2 question-dependent captions (rules + optional LLM fallback)",
+ "source_questions": "/kaggle/input/datasets/mnhlfuch/vqa-v2/VQA v2/VQA v2/Questions/v2_OpenEnded_mscoco_train2014_questions.json",
+ "source_annotations": "/kaggle/input/datasets/mnhlfuch/vqa-v2/VQA v2/VQA v2/Annotations/v2_mscoco_train2014_annotations.json",
+ "num_samples": 283707,
+ "post_filter_count": 283707,
+ "input_count": 443757,
+ "directly_visual_count": 283707,
+ "not_directly_visual_count": 143880,
+ "ocr_excluded_count": 15824,
+ "duplicate_count": 88,
+ "min_consensus": 0.0,
+ "low_consensus_excluded_count": 0,
+ "dropped_empty_count": 8,
+ "validation_retry_count": 0,
+ "validation_failure_count": 250,
+ "validation_flagged_count": 27790,
+ "rule_validation_reject_count": 73,
+ "process_started_at": "2026-10-20T12:15:56+03:30",
+ "process_ended_at": "2026-11-08T14:57:54+00:00",
+ "process_duration_seconds": 1663918.0,
+ "rule_counts": {
+  "llm_fallback": 216448,
+  "what_color": 37788,
+  "how_many": 23903,
+  "what_is_doing": 4940,
+  "who": 628
+ },
+ "versions": {
+  "classifier_prompt": "v20",
+  "generation_prompt": "v10",
+  "llm_validator": "v10",
+  "fast_validator": "v11",
+  "caption_judge_prompt": "j2",
+  "caption_regen_prompt": "r2+genv10",
+  "caption_suspicious_check": "s2"
+ },
+ "question_classifier": {
+  "model": "qwen2.5:3b-instruct-q4_K_M",
+  "host": "http://localhost:11434",
+  "prompt_version": "v20",
+  "parallel": 4,
+  "blacklist_drop_enabled": true,
+  "fast_path_enabled": true,
+  "batch_size": 10,
+  "label_counts": {
+   "DIRECTLY_VISUAL": 406573,
+   "NOT_DIRECTLY_VISUAL": 21272,
+   "OFFLINE_CANDIDATE_DROP": 0,
+   "PARSE_FAIL_DROP": 0,
+   "PARSE_FAIL_KEEP": 406573,
+   "BLACKLIST_NDV": 21272
+  }
+ },
+ "llm": {
+  "model": "qwen2.5:3b-instruct-q4_K_M",
+  "batch_size": 5,
+  "workers": 8,
+  "host": "http://127.0.0.1:11434",
+  "prompt_version": "v10",
+  "num_ctx": 4096,
+  "failure_log": "/kaggle/working/src/QuestionDependentCaptionGenerator/outputs/vqa_v2_question_dependent_captions_train2014.json.llm_failures",
+  "retry_audit_log": "/kaggle/working/src/QuestionDependentCaptionGenerator/outputs/vqa_v2_question_dependent_captions_train2014_validation_audit.jsonl",
+  "validation": {
+   "retry_rounds": 1,
+   "single_retries": 1,
+   "salvage_retry_rounds": 1,
+   "salvage_single_retries": 1,
+   "tier": "fast_fail_no_hard_error_found+batch_llm_judge",
+   "fast_validator_version": "v11",
+   "llm_validator_version": "v10",
+   "overlap_fail_threshold": 0.3,
+   "overlap_pass_threshold": 0.5,
+   "min_words": 3,
+   "max_words": 30
+  }
+ },
+ "validation": {
+  "fast_validator_version": "v11",
+  "llm_validator_version": "v10",
+  "min_words": 3,
+  "max_words": 30,
+  "overlap_fail_threshold": 0.3,
+  "overlap_pass_threshold": 0.5,
+  "llm_batch_size": 10,
+  "relation_min_ratio": 0.5,
+  "fast_fail_count": 0,
+  "fast_no_hard_error_found_count": 406315,
+  "llm_pass_count": 392289,
+  "llm_suspicious_count": 14026,
+  "llm_already_judged_count": 337948,
+  "validation_log": "/kaggle/working/src/QuestionDependentCaptionGenerator/outputs/vqa_v2_question_dependent_captions_train2014_validation_log.jsonl",
+  "validation_suspicious_sidecar": "/kaggle/working/src/QuestionDependentCaptionGenerator/outputs/vqa_v2_question_dependent_captions_train2014_validation_suspicious.json"
+ },
+ "question_reclassifier": {
+  "version": "r1",
+  "model": "qwen2.5:3b-instruct-q4_K_M",
+  "host": "http://127.0.0.1:11434",
+  "prompt_version": "v20",
+  "parallel": 8,
+  "batch_size": 10,
+  "input_name": "vqa_v2_question_dependent_captions_train2014.json",
+  "blacklist_drop_enabled": false,
+  "started_at": "2026-11-08T21:52:21+00:00",
+  "ended_at": "2026-11-09T04:44:37+00:00",
+  "rows_before": 406315,
+  "rows_after": 283707,
+  "label_counts": {
+   "DIRECTLY_VISUAL": 283707,
+   "NOT_DIRECTLY_VISUAL": 122608,
+   "NEEDS_OPINION": 48468,
+   "NEEDS_KNOWLEDGE": 62631,
+   "NEEDS_OCR": 11509,
+   "PARSE_FAIL_KEEP": 32
+  },
+  "not_directly_visual_file": "vqa_v2_question_dependent_captions_train2014_not_directly_visual_reclassified.json"
+ },
+ "caption_error_fix": {
+  "version": "c1",
+  "model": "qwen2.5:7b-instruct-q4_K_M",
+  "judge_prompt_version": "j2",
+  "regen_prompt_version": "r2+genv10",
+  "regen_rounds": 2,
+  "input_name": "vqa_v2_question_dependent_captions_train2014.json",
+  "batch_size": 10,
+  "regen_batch_size": 5,
+  "regen_single_fallback": true,
+  "regen_temperature": 0.3,
+  "llm_parallel": 8,
+  "session_started_at": "2026-11-10T07:37:07+00:00",
+  "written_at": "2026-11-10T13:41:23+00:00",
+  "progress": {
+   "scope": "all",
+   "rows_total": 283707,
+   "rows_in_scope": 283707,
+   "rows_judged": 283707,
+   "rows_left": 0,
+   "rows_left_all": 0,
+   "original_verdict_counts": {
+    "ok": 250987,
+    "WRONG": 28153,
+    "GRAMMAR_ISSUE_ONLY": 4567
+   },
+   "original_wrong_reasons": {
+    "meaning_changed": 13577,
+    "answer_missing": 7376,
+    "answer_contradicted": 3156,
+    "added_facts": 1832,
+    "unrelated": 2212
+   },
+   "regenerated": 28153,
+   "fixed": 26476,
+   "still_wrong": 1677,
+   "final_verdict_counts": {
+    "ok": 277318,
+    "GRAMMAR_ISSUE_ONLY": 4712,
+    "WRONG": 1677
+   },
+   "complete": true,
+   "complete_all": true,
+   "suspicious": 30585,
+   "suspicious_judged_rows": 30585,
+   "suspicious_reason_counts": {
+    "extra_words": 29970,
+    "polarity_flip": 778
+   }
+  },
+  "session_hours": 6.068
+ }
+}

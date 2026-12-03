@@ -29,7 +29,8 @@ folder `QuestionDependentCaptionGenerator/`), in this order: keyword filters and
 checks (3B), classification of the generated records (3B; the first classification run got no reply from the model, so
 classification was run on the 406,315 generated records), validation and regeneration (7B). The earlier version also let the
 3B model mark captions during generation; that mark neither removed nor changed any caption, the 7B validation judged all
-283,707 records regardless of it, and it is not part of the release. The prompts and rules are unchanged. Running the present
+283,707 records regardless of it, and it is not part of the release. The prompts and rules are unchanged. The original metadata block of the released file, with all
+counts of the run, is kept in `CaptionGenerator/provenance/original_info_train2014.json`. Running the present
 code gives a dataset of the same construction, not the identical file.
 
 ## 2. Captioners (two notebooks, about 4.7 h each)

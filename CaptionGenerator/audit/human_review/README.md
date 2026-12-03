@@ -29,4 +29,9 @@ python analyse_review.py --labels labels_reviewer1.json labels_reviewer2_items1-
 | 5 visually answerable | 14 / 12 | 88% | 0.47 |
 | correct (1–3) | 4 / 4 | 96% | 0.48 |
 
+**Second check of criterion 5.** 50 random items of 101–500 (seed 20261203, `visual_check_items.json`), labelled by the
+second reviewer for criterion 5 only, with a page that showed no other labels (`labels_reviewer2_visual_check.json`,
+`python analyse_visual_check.py`). Not answerable from the image: reviewer 1 3/50 (6%), reviewer 2 4/50 (8%, 95% interval
+3.2% to 18.8%); agreement 45/50, κ 0.23, one item marked by both.
+
 κ is unstable here because "No" is rare; where one reviewer gave no "No" at all it is 0 whatever the agreement.
