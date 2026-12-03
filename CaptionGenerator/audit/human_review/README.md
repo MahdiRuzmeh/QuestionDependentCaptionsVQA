@@ -18,7 +18,10 @@ The rates use this file; they are the same as with reviewer 1 alone. Agreement a
 python analyse_review.py --labels labels_reviewer1.json labels_reviewer2_items1-100.json --adjudicated labels_adjudicated.json
 ```
 
-**Results** (`review_results.md`): estimated error rate of the training captions 1.8% (95% interval 1.3% to 3.3%).
+**Results** (`review_results.md`, all values produced by `analyse_review.py`): semantic error rate of the training captions
+1.9% (95% interval 1.3% to 3.3%); strict score (all five criteria) 278/300 and 163/200, weighted 91.5% (88.3% to 93.7%).
+Criterion 5 has 650 judgements: 500 by reviewer 1, plus reviewer 2 on items 1–100 and on 50 items of 101–500, so 150 items have
+two judgements.
 
 | Criterion, items 1–100 | No, reviewer 1 / 2 | Agreement | Cohen's κ |
 |---|--:|--:|--:|

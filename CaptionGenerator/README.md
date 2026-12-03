@@ -65,7 +65,7 @@ python -m validation.validate_captions --input outputs/<file>.json --output-dir 
 | regenerated 28,153: ok / GRAMMAR_ISSUE_ONLY / still WRONG | 26,331 / 145 / 1,677 |
 | final: **ok** / GRAMMAR_ISSUE_ONLY / WRONG | **277,318** / 4,712 / 1,677 |
 
-The execution order of the released file is described in [`REPRODUCIBILITY.md`](../REPRODUCIBILITY.md).
+Counts, provenance and the execution order of the released file: [`DATASET_COUNTS.md`](DATASET_COUNTS.md).
 
 ## Kaggle
 

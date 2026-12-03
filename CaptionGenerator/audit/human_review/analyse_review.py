@@ -21,7 +21,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 CRIT = ["answer", "subject", "facts", "grammar", "visual"]
 NAMES = {"answer": "1 answer stated correctly", "subject": "2 subject and relation kept", "facts": "3 no added fact",
-         "grammar": "4 grammatical", "visual": "5 visually answerable", "correct": "correct (1 and 2 and 3)"}
+         "grammar": "4 grammatical", "visual": "5 visually answerable", "correct": "semantically correct (1 and 2 and 3)",
+         "strict": "strict (all five criteria)"}
+SCORES = ["correct", "strict"]  # Finglish: semantic = 1-3; strict = har panj meyar
 
 
 def wilson(k: int, n: int, z: float = 1.96):
@@ -49,7 +51,8 @@ def complete(lab):
 
 
 def with_correct(lab):
-    return {**lab, "correct": int(lab["answer"] == 1 and lab["subject"] == 1 and lab["facts"] == 1)}
+    return {**lab, "correct": int(lab["answer"] == 1 and lab["subject"] == 1 and lab["facts"] == 1),
+            "strict": int(all(lab[c] == 1 for c in CRIT))}
 
 
 def main() -> None:
@@ -69,7 +72,7 @@ def main() -> None:
            "groups": {}, "weighted": {}, "agreement": {}}
     pop = meta["population"]
     total = sum(pop.values())
-    for c in CRIT + ["correct"]:
+    for c in CRIT + SCORES:
         res["groups"][c] = {}
         for g in ("unflagged", "flagged"):
             vals = [l[c] for i, l in labs.items() if group[i] == g]
@@ -89,18 +92,21 @@ def main() -> None:
     # the item order is random, so the No counts should not depend on the position
     blocks = [(1, 100), (101, 200), (201, 300), (301, 400), (401, 500)]
     res["order"] = {f"{a}-{b}": {"n": sum(a <= i <= b for i in labs), **{c: sum(1 - l[c] for i, l in labs.items() if a <= i <= b)
-                                 for c in CRIT + ["correct"]}} for a, b in blocks}
+                                 for c in CRIT + SCORES}} for a, b in blocks}
 
     if len(files) > 1:
         a = {int(i): l for i, l in files[0]["labels"].items() if complete(l)}
         b = {int(i): l for i, l in files[1]["labels"].items() if complete(l)}
         both = sorted(set(a) & set(b))
-        for c in CRIT + ["correct"]:
+        for c in CRIT + SCORES:
             x = [with_correct(a[i])[c] for i in both]
             y = [with_correct(b[i])[c] for i in both]
             res["agreement"][c] = {"n": len(both), "agree": sum(u == v for u, v in zip(x, y)) / max(1, len(both)),
                                    "kappa": kappa(x, y),
                                    "matrix": {f"{u}{v}": sum((p, q) == (u, v) for p, q in zip(x, y)) for u in (1, 0) for v in (1, 0)},
+                                   "positive_agreement": 2 * sum(u == v == 1 for u, v in zip(x, y)) / max(1, sum(x) + sum(y)),
+                                   "negative_agreement": (2 * sum(u == v == 0 for u, v in zip(x, y)) / (2 * len(x) - sum(x) - sum(y))
+                                                          if 2 * len(x) - sum(x) - sum(y) else None),
                                    "disagreements": [i for i, u, v in zip(both, x, y) if u != v]}
 
     L = ["# Human review of the question-dependent captions", "",
@@ -108,7 +114,7 @@ def main() -> None:
          f"missing {missing} {[i for i in sorted(group) if i not in labs]}.", "",
          "| Criterion | Unflagged: rate [95% CI] (k/n) | Flagged: rate [95% CI] (k/n) | Weighted population rate [95% CI] |",
          "|---|---|---|---|"]
-    for c in CRIT + ["correct"]:
+    for c in CRIT + SCORES:
         u, f, w = res["groups"][c]["unflagged"], res["groups"][c]["flagged"], res["weighted"][c]
         L.append(f"| {NAMES[c]} | {100*u['rate']:.1f} [{100*u['lo']:.1f}, {100*u['hi']:.1f}] ({u['k']}/{u['n']}) | "
                  f"{100*f['rate']:.1f} [{100*f['lo']:.1f}, {100*f['hi']:.1f}] ({f['k']}/{f['n']}) | "
@@ -117,13 +123,23 @@ def main() -> None:
     L += ["", f"**Estimated caption error rate of the training data** (1 − correct, weights {pop['unflagged']}/{total} and "
           f"{pop['flagged']}/{total}): **{100*(1-e['rate']):.1f}%** [{100*(1-e['hi']):.1f}, {100*(1-e['lo']):.1f}]."]
     L += ["", "No counts by position in the (random) item order:", "",
-          "| Items | n | " + " | ".join(NAMES[c] for c in CRIT + ["correct"]) + " |", "|---|--:|" + "--:|" * 6]
+          "| Items | n | " + " | ".join(NAMES[c] for c in CRIT + SCORES) + " |", "|---|--:|" + "--:|" * len(CRIT + SCORES)]
     for b, o in res["order"].items():
-        L.append(f"| {b} | {o['n']} | " + " | ".join(str(o[c]) for c in CRIT + ["correct"]) + " |")
+        L.append(f"| {b} | {o['n']} | " + " | ".join(str(o[c]) for c in CRIT + SCORES) + " |")
     if res["agreement"]:
-        L += ["", "| Criterion | Overlap items | Yes/Yes | Yes/No | No/Yes | No/No | Agreement | Cohen's kappa | Disagreements |", "|---|--:|--:|--:|--:|--:|--:|--:|---|"]
+        L += ["", "Agreement on the overlap items, labels before any discussion. Positive/negative agreement = 2·YY/(2·YY+YN+NY) and 2·NN/(2·NN+YN+NY).", "",
+              "| Criterion | Overlap items | Yes/Yes | Yes/No | No/Yes | No/No | Agreement | Cohen's kappa | Positive | Negative | Disagreements |",
+              "|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|---|"]
         for c, a in res["agreement"].items():
-            L.append(f"| {NAMES[c]} | {a['n']} | {a['matrix']['11']} | {a['matrix']['10']} | {a['matrix']['01']} | {a['matrix']['00']} | {100*a['agree']:.1f}% | {a['kappa']:.2f} | {', '.join(map(str, a['disagreements'][:20]))} |")
+            L.append(f"| {NAMES[c]} | {a['n']} | {a['matrix']['11']} | {a['matrix']['10']} | {a['matrix']['01']} | {a['matrix']['00']} | {100*a['agree']:.1f}% | {a['kappa']:.2f} | {100*a['positive_agreement']:.1f}% | {'–' if a['negative_agreement'] is None else f"{100*a['negative_agreement']:.1f}%"} | {', '.join(map(str, a['disagreements'][:20]))} |")
+    vc = HERE / "visual_check_results.json"
+    if vc.exists():
+        v = json.loads(vc.read_text(encoding="utf-8"))
+        L += ["", "**Judgements of criterion 5 (visually answerable).** 500 items by reviewer 1; two judgements for 150 items: "
+              f"items 1–100 (all five criteria, both reviewers) and {v['n']} random items of 101–500 (criterion 5 only, reviewer 2, seed "
+              f"{v['seed']}; `analyse_visual_check.py`). In total 650 judgements of criterion 5 on 500 items. The {v['n']}-item check is "
+              "reported separately and is not merged into the rates above: agreement "
+              f"{100*v['agreement']:.0f}%, kappa {v['kappa']:.2f}, positive {100*v['positive_agreement']:.1f}%, negative {100*v['negative_agreement']:.1f}%."]
     (HERE / "review_results.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     (HERE / "review_results.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
     print("\n".join(L))

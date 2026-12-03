@@ -109,6 +109,22 @@
     "n": 200,
     "k": 171
    }
+  },
+  "strict": {
+   "unflagged": {
+    "rate": 0.9266666666666666,
+    "lo": 0.8914679042010732,
+    "hi": 0.9510763688675256,
+    "n": 300,
+    "k": 278
+   },
+   "flagged": {
+    "rate": 0.815,
+    "lo": 0.7554281794988185,
+    "hi": 0.8626988367726394,
+    "n": 200,
+    "k": 163
+   }
   }
  },
  "weighted": {
@@ -141,6 +157,11 @@
    "rate": 0.9814209920260014,
    "lo": 0.9665156834797783,
    "hi": 0.9865720079971707
+  },
+  "strict": {
+   "rate": 0.9146494878322599,
+   "lo": 0.8825911383514891,
+   "hi": 0.937028955901773
   }
  },
  "agreement": {
@@ -154,6 +175,8 @@
     "01": 0,
     "00": 0
    },
+   "positive_agreement": 0.9949748743718593,
+   "negative_agreement": 0.0,
    "disagreements": [
     78
    ]
@@ -168,6 +191,8 @@
     "01": 0,
     "00": 0
    },
+   "positive_agreement": 0.9949748743718593,
+   "negative_agreement": 0.0,
    "disagreements": [
     22
    ]
@@ -182,6 +207,8 @@
     "01": 3,
     "00": 1
    },
+   "positive_agreement": 0.979381443298969,
+   "negative_agreement": 0.3333333333333333,
    "disagreements": [
     37,
     38,
@@ -199,6 +226,8 @@
     "01": 3,
     "00": 0
    },
+   "positive_agreement": 0.9847715736040609,
+   "negative_agreement": 0.0,
    "disagreements": [
     7,
     36,
@@ -215,6 +244,8 @@
     "01": 7,
     "00": 7
    },
+   "positive_agreement": 0.9310344827586207,
+   "negative_agreement": 0.5384615384615384,
    "disagreements": [
     34,
     43,
@@ -240,11 +271,45 @@
     "01": 2,
     "00": 2
    },
+   "positive_agreement": 0.9791666666666666,
+   "negative_agreement": 0.5,
    "disagreements": [
     22,
     37,
     38,
     56
+   ]
+  },
+  "strict": {
+   "n": 100,
+   "agree": 0.83,
+   "kappa": 0.4385733157199472,
+   "matrix": {
+    "11": 73,
+    "10": 6,
+    "01": 11,
+    "00": 10
+   },
+   "positive_agreement": 0.8957055214723927,
+   "negative_agreement": 0.5405405405405406,
+   "disagreements": [
+    7,
+    22,
+    34,
+    36,
+    37,
+    38,
+    43,
+    53,
+    54,
+    69,
+    73,
+    74,
+    77,
+    82,
+    85,
+    87,
+    96
    ]
   }
  },
@@ -256,7 +321,8 @@
    "facts": 5,
    "grammar": 3,
    "visual": 14,
-   "correct": 5
+   "correct": 5,
+   "strict": 22
   },
   "101-200": {
    "n": 100,
@@ -265,7 +331,8 @@
    "facts": 5,
    "grammar": 1,
    "visual": 3,
-   "correct": 5
+   "correct": 5,
+   "strict": 8
   },
   "201-300": {
    "n": 100,
@@ -274,7 +341,8 @@
    "facts": 4,
    "grammar": 3,
    "visual": 0,
-   "correct": 4
+   "correct": 4,
+   "strict": 7
   },
   "301-400": {
    "n": 100,
@@ -283,7 +351,8 @@
    "facts": 7,
    "grammar": 2,
    "visual": 3,
-   "correct": 8
+   "correct": 8,
+   "strict": 12
   },
   "401-500": {
    "n": 100,
@@ -292,7 +361,8 @@
    "facts": 7,
    "grammar": 0,
    "visual": 3,
-   "correct": 8
+   "correct": 8,
+   "strict": 10
   }
  }
 }
